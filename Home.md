@@ -5,6 +5,8 @@ Content-Type: application/json
 Host: localhost:8014
 Content-Length: 0
 
+[{"Id":1,"Name":"Василий Иванов","Wallet":"123"},{"Id":2,"Name":"Пёрт Аркадьевич","Wallet":"1234"},{"Id":3,"Name":"Станислав","Wallet":"3"}]
+
 
 
 # создание лота
