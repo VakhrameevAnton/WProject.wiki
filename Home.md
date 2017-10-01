@@ -1,3 +1,12 @@
+# Установки ида транзакции бч для ставки
+POST http://localhost:8014/Auction/bets/1/settransactionid/123123 HTTP/1.1
+User-Agent: Fiddler
+Content-Type: application/json
+Host: localhost:8014
+Content-Length: 0
+
+
+
 # Список пользователей
 GET http://localhost:8014/Auction/users HTTP/1.1
 User-Agent: Fiddler
