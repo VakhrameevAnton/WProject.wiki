@@ -1,3 +1,12 @@
+# Список пользователей
+GET http://localhost:8014/Auction/users HTTP/1.1
+User-Agent: Fiddler
+Content-Type: application/json
+Host: localhost:8014
+Content-Length: 0
+
+
+
 # создание лота
 
 POST http://localhost:49954/Auction/lots HTTP/1.1
