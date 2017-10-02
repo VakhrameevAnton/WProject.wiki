@@ -19,7 +19,7 @@ Content-Length: 0
 [{"Id":1,"Name":"Василий Иванов","Wallet":"123"},{"Id":2,"Name":"Пёрт Аркадьевич","Wallet":"1234"},{"Id":3,"Name":"Станислав","Wallet":"3"}]
 ```
 
-# создание лота
+# Создание лота
 ```
 POST http://localhost:49954/Auction/lots HTTP/1.1
 Host: localhost:49954
